@@ -1,0 +1,6 @@
+Item,Quantity,Purpose
+Arduino Uno R3,1,Bench target
+Potentiometer,1,Analog input source
+Push button,1,Active-low acknowledge
+LED,2,Warning and fault indications
+Current-limiting resistor,2,Select for board and LED
